@@ -1,0 +1,15 @@
+0-12|탄생과 유년기|Birth and childhood|降生与童年|Nacimiento e infancia
+13-16|세례와 갈릴리 사역의 시작|Baptism and the beginning of the Galilean ministry|受洗与加利利事工的开始|Bautismo e inicio del ministerio en Galilea
+17-41|가르침과 표적|Teaching and signs|教导与神迹|Enseñanzas y señales
+42-54|예루살렘 입성과 수난|Entry into Jerusalem and the Passion|进入耶路撒冷与受难|Entrada en Jerusalén y pasión
+55-61|부활과 승천|Resurrection and ascension|复活与升天|Resurrección y ascensión
+62-71|예루살렘 공동체|The Jerusalem community|耶路撒冷群体|Comunidad de Jerusalén
+72-83|유대와 사마리아에서 안디옥까지|From Judea and Samaria to Antioch|从犹太和撒马利亚到安提阿|De Judea y Samaria a Antioquía
+84-87|안디옥 파송과 예루살렘 회의|Commissioning at Antioch and the Jerusalem council|安提阿差遣与耶路撒冷会议|Envío desde Antioquía y concilio de Jerusalén
+88-99|마게도냐와 아가야, 에베소|Macedonia, Achaia and Ephesus|马其顿、亚该亚与以弗所|Macedonia, Acaya y Éfeso
+100-110|바울의 재판과 로마행|Paul’s hearings and voyage to Rome|保罗受审与前往罗马|Audiencias de Pablo y viaje a Roma
+111-111|원역사|Primeval history|太古史|Historia primordial
+112-112|이스라엘의 출애굽|Israel’s departure from Egypt|以色列出埃及|Salida de Egipto
+113-113|통일 왕국|United monarchy|统一王国|Monarquía unida
+114-114|유다 왕국 말기와 유배|End of Judah and exile|犹大末期与被掳|Fin de Judá y exilio
+115-115|포로 귀환|Return from exile|被掳归回|Retorno del exilio
