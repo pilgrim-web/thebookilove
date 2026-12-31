@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lxT4ZG10xtIG48GM51B57miKXgLss+D855gLmhXAX2g='; style-src 'sha256-j6t3PUNNuThCpYj4TPc3HEVFvkKBOpaVFUgsu2L8hZ8='; connect-src 'self'; worker-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>The Book I love</title>
+<!doctype html><html lang="en"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-qPVie+szyB/dOtsekZBDHbJzlKyH4RtkH2dMnq5iPRs='; style-src 'sha256-j6t3PUNNuThCpYj4TPc3HEVFvkKBOpaVFUgsu2L8hZ8='; connect-src 'self'; worker-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>The Book I love</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fafaf7;color:#203c38;font:15px/1.6 Arial,sans-serif;word-break:keep-all}header{background:white;border-bottom:1px solid #e2e6df}main,nav{width:min(1100px,92%);margin:auto}nav,.row,.bar,button{display:flex;align-items:center;gap:10px}nav{height:76px;gap:30px}button,select,input,textarea{font:inherit;color:inherit;cursor:pointer;border:1px solid #dde2db;border-radius:9px;background:white;padding:9px 14px}button{justify-content:center}button:hover,select:hover{background:#edf4ef;border-color:#74a399}nav button,.plain{background:none;border:none;padding:6px 2px}nav button{height:100%;color:#6b7773;border-radius:0;border-bottom:3px solid transparent}nav .on{border-color:#196858;color:#196858;font-weight:bold}.brand{margin-right:auto;font:bold 22px Georgia,serif;letter-spacing:-1px;color:#154f45}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.brand svg{width:32px;height:32px}main{padding:34px 0 70px}.label,small{color:#52736b;font-size:13px}.label{font-weight:bold;letter-spacing:2px}h1,h2,h3,p{margin:0}h1{font: bold 48px/1.4 Georgia,serif;letter-spacing:-2px;margin:12px 0 5px}h1 span{font:italic 30px Georgia;color:#668178;letter-spacing:0}p{color:#5b6f68}.primary{background:#175c50;color:white;border:none;padding:13px 21px;font-weight:bold}.primary:hover{background:#10453c}.bar{justify-content:space-between;flex-wrap:wrap;margin:32px 0 17px}h2{font-size:22px;letter-spacing:-.7px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.current b,.active{background:#205f53;color:white}.row{flex-wrap:wrap}.grid.read{grid-template-columns:1fr 1fr;margin:18px 0}.verse{font:21px/1.85 Georgia,serif;margin-top:12px;overflow-wrap:anywhere}.word{cursor:pointer;border-radius:4px}.word:hover,.picked{background:#f5dfae;color:#553914}.box{margin-bottom:12px;background:white;border:1px solid #e0e5de;border-radius:13px;padding:18px;min-width:0}.read .box{margin:0;padding:23px}.tag{font-size:13px;color:#1d6655;font-weight:bold}.tag span{color:#78857f;font-weight:400;margin-left:8px}textarea,input{width:100%;cursor:text}textarea{min-height:130px;resize:vertical;margin:12px 0}.note{white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0}.muted,footer{color:#677b74;font-size:13px}footer{margin-top:36px}a{color:#226957}dialog{width:min(450px,94%);border:none;border-radius:18px;color:inherit;padding:24px}dialog::backdrop{background:#142e2d66}dialog .bar,main>.bar:first-child{margin-top:0}dialog p{margin:14px 0}.tools{margin:14px 0}.tools button{font-size:14px;padding:7px 12px}summary{cursor:pointer}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
@@ -470,7 +470,7 @@ function reader(){names[4]=sourceLabel(k);versions[4]=isOT(k)?"TAHOT":"SBLGNT";
 
  let [b,c,v]=k.split('.').map(Number),idx=keys.indexOf(k)
  let warning=(!D[k].slice(0,b>=27?4:5).every(x=>!unavailable(x))||b===7&&c===13||b===5&&c===16&&v>=23||b===26&&c===13&&v===1||b===24&&v>=13||b===3&&c===8&&v===1)?'<p class="notice muted">'+T(35)+'.</p>':''
- $('m').innerHTML='<div class="bar top"><div class=row>'+sel('book',books,b)+sel('ch',sizes[b].map((_,i)=>i+1+''+T(26)+''),c-1)+sel('vs',Array.from({length:sizes[b][c-1]},(_,i)=>i+1+''+T(32)+''),v-1)+'</div><div class=row>'+(mode?'':btn('mark',I('mark')+''+T(36)+'',marks.includes(k)?'active':'')+btn('prev',I('left'),'','aria-label="'+T(37)+'" '+(idx?'':'disabled'))+btn('next',I('right'),'','aria-label="'+T(38)+'" '+(idx===keys.length-1?'disabled':'')))+'</div></div>'+readingControls()+'<div class="row tools">'+names.map((n,j)=>btn('toggle:'+j,n,show.includes(j)?'active':'','aria-pressed="'+show.includes(j)+'"')).join('')+(b>=27&&show.includes(4)?btn('points',(pointed?'✓ ':'')+tr('모음기호','Vowel points','元音符号','Vocales')):'')+btn('toggleCross',(crossOn?'✓ ':'')+crossTitle(),crossOn?'active':'')+btn('dict',''+T(39)+'')+(mode&&show.includes(2)?btn('pinyin',py?''+T(40)+'':'拼音'):'')+'</div>'+(mode?chapterView():'<small>'+T(41)+'.</small>'+warning+'<div class="grid read">'+show.map(j=>card(j)).join('')+'</div>')+notePanel(k)
+ $('m').innerHTML='<div class="bar top"><div class=row>'+sel('book',books,b)+sel('ch',sizes[b].map((_,i)=>i+1+''+T(26)+''),c-1)+sel('vs',Array.from({length:sizes[b][c-1]},(_,i)=>i+1+''+T(32)+''),v-1)+'</div><div class=row>'+(mode?'':btn('mark',I('mark')+''+T(36)+'',marks.includes(k)?'active':'')+btn('prev',I('left'),'','aria-label="'+T(37)+'" '+(idx?'':'disabled'))+btn('next',I('right'),'','aria-label="'+T(38)+'" '+(idx===keys.length-1?'disabled':'')))+'</div></div>'+readingControls()+'<div class="row tools">'+names.map((n,j)=>btn('toggle:'+j,n,show.includes(j)?'active':'','aria-pressed="'+show.includes(j)+'"')).join('')+(b>=27&&show.includes(4)?btn('points',(pointed?'✓ ':'')+tr('모음기호','Vowel points','元音符号','Vocales')):'')+btn('toggleCross',(crossOn?'✓ ':'')+crossTitle(),crossOn?'active':'')+btn('dict',''+T(39)+'')+(mode&&show.includes(2)?btn('pinyin',py?''+T(40)+'':'拼音'):'')+'</div>'+(mode?chapterView():'<small>'+T(41)+'.</small>'+warning+'<div class="grid read">'+show.map(j=>card(j)).join('')+'</div>')+(b===5?btn('rom:'+(c-1),tr('로마서 연구','Romans (KO)','罗马书（韩语）','Romanos (KO)'),'hit'):'')+notePanel(k)
  paint()
  bindPanes()
 }
@@ -564,6 +564,7 @@ document.addEventListener('click',async e=>{
   else cxOpen()
   break}
  case 'main':welcome();break
+ case 'rom':romStudy(n);break
  case 'study':study(n);break
  case 'finish':{const key='study.done.'+n;if(write(key,!read(key,false)))study(n);else $('msg').textContent=T(92);break}
  case 'term':{const data=await catalog(),idx=data.findIndex(a=>a[0][0]===arg);if(idx>=0&&target.isConnected){modal(labels()[3],action('entry'+idx,arg));await entry(idx)}break}
@@ -1828,11 +1829,64 @@ function welcome(){
  $('frontSearch').onsubmit=e=>{e.preventDefault();cxOpen($('frontTerm').value.trim())}
  showStatus();scrollTo(0,0)
 }
+// Romans uses reader book index 5. References are validated at build/test time.
+const romUnits=[
+['복음을 부끄러워하지 않는 이유','구원론','5.1.16 5.1.17 5.3.22 5.10.12 8.3.11','16절과 17절의 이유를 나타내는 표현을 따라가 보세요. 복음이 누구에게 어떤 능력인지 밝힌 뒤, 바울은 그 안에서 무엇이 드러나는지 설명합니다.','유대인에게 먼저라는 순서와 믿는 모든 사람이라는 범위를 구별하세요. 순서를 자격 제한으로 읽으면 10장 12절과 어떻게 충돌할까요?'],
+['판단하는 사람의 자리','심판','5.2.1 5.2.6 5.2.11 5.3.9','1장의 고발에 동의하던 독자가 2장에서는 판단하는 사람으로 불립니다. 화자가 누구를 향해 말하는지 표시하세요.','행위에 따른 심판과 3장의 보편적 죄 선언은 각각 어떤 질문에 답합니까?'],
+['자랑이 배제되는 이유','칭의','5.3.20 5.3.21 5.3.24 5.3.27 5.3.29','율법의 행위와 율법의 증언에 쓰인 율법이라는 말을 비교하세요. 바울의 논증은 하나님이 누구의 하나님인가로 이어집니다.','은혜와 자랑의 관계를 설명하고 그 논리를 민족 간 우월감에 적용해 보세요.'],
+['아브라함의 시간표','언약','27.15.6 27.17.10 5.4.9 5.4.11','창세기에서 믿음과 할례가 등장하는 순서를 확인하세요. 로마서는 이 순서를 아브라함이 누구의 조상인지 설명하는 근거로 씁니다.','표징과 조건을 바꾸어 읽으면 어느 구절이 설명되지 않습니까?'],
+['두 사람의 행위','인간론','5.5.12 5.5.15 5.5.17 5.5.19','아담과 그리스도를 두 열로 나누고 한 사람의 행위와 많은 사람에게 미친 결과를 적으세요.','15절의 차이를 지우면 은혜의 어떤 특징이 사라집니까?'],
+['은혜와 새로운 삶','성화','5.6.1 5.6.4 5.6.11 5.6.13','세례를 통해 묘사되는 죽음과 삶을 먼저 읽고, 이어지는 명령이 무엇에 근거하는지 찾으세요.','은혜가 죄를 지속할 허가라는 주장에 두 절을 연결해 답하세요.'],
+['율법과 죄의 역할','율법론','5.7.7 5.7.12 5.7.13 5.7.24','계명과 죄 가운데 무엇이 기회를 잡고 무엇을 일으키는지 주어와 동사를 표시하세요.','화자의 정체에 대한 의견이 달라도 본문에서 함께 확인할 수 있는 판단은 무엇입니까?'],
+['탄식 속의 소망','성령론','5.8.15 5.8.22 5.8.23 5.8.26','피조물과 신자와 성령이 각각 어떻게 탄식하는지 비교하세요. 양자 됨을 이미 받은 것과 기다리는 것으로 표현하는 대목을 찾으세요.','고난이 곧 믿음의 실패라는 설명을 본문으로 평가하세요.'],
+['약속과 슬픔','선택','5.9.2 5.9.6 5.9.15 5.11.1','이스라엘에 대한 슬픔에서 하나님의 말씀이 실패했는가라는 질문으로 옮겨 가는 과정을 읽으세요.','9장만으로 이스라엘의 최종 운명을 단정하기 전에 11장의 어떤 질문을 고려해야 합니까?'],
+['듣기까지의 과정','선교','5.10.9 5.10.12 5.10.14 5.10.15','부름에서 보냄으로 거슬러 올라가는 질문을 찾아 실제 사건의 순서로 다시 배열하세요.','12절이 전하는 사람의 대상 선택에 어떤 영향을 줍니까?'],
+['접붙인 가지의 경고','이스라엘과 교회','5.11.17 5.11.18 5.11.20 5.11.29','뿌리와 가지 중 어느 쪽이 다른 쪽을 지탱하는지 확인하고 경고를 받는 대상을 찾으세요.','이 비유를 민족적 우월감의 근거로 읽기 어려운 이유를 설명하세요.'],
+['몸으로 드리는 예배','기독교 윤리','5.12.1 5.12.4 5.12.6 5.12.18','한 사람의 몸에서 여러 지체로 시야가 넓어지는 과정을 살피세요. 은사 목록에서 공동체를 위한 행동을 찾으세요.','갈등 상황을 하나 정하고 18절의 명령과 그 한계를 함께 적용하세요.'],
+['권세와 사랑','공공신학','5.13.1 5.13.4 5.13.8 5.13.10','권세의 역할을 설명하는 말과 이웃에게 해를 끼치지 말라는 요구를 나란히 읽으세요.','본문이 밝힌 역할과 오늘의 구체적 정책에 대한 판단을 구분하세요.'],
+['식탁에서의 판단','양심','5.14.3 5.14.6 5.14.13 5.14.19','먹는 쪽과 먹지 않는 쪽이 서로에게 범할 수 있는 잘못을 구분하세요.','공동 식사에서 서로 다른 양심을 존중할 방법을 두 가지 제시하세요.'],
+['서로 받는 공동체','교회론','5.15.1 5.15.7 5.15.9 5.15.13','서로 받으라는 요청에서 그리스도의 행동과 열방에 대한 인용이 하는 일을 찾으세요.','14장의 식탁 문제를 15장의 공동체 목표와 연결해 설명하세요.'],
+['이름으로 남은 동역','사역','5.16.1 5.16.3 5.16.5 5.16.7','인사말에서 사람 이름과 그들에게 붙은 역할, 장소를 각각 기록하세요.','직접 확인한 역할과 오늘의 직분에 대한 추론을 구분해 동역 관계를 설명하세요.']
+]
+const romFeedback=[
+'1:16에서 구원의 대상은 믿는 모든 사람입니다. 10:12에서 같은 주께서 부르는 모든 이에게 풍성히 주신다는 진술은 민족을 구원의 자격으로 삼는 독해를 제한합니다.',
+'2:6과 2:11은 심판의 기준과 공정성을, 3:9는 그 심판 앞에 있는 두 집단의 처지를 다룹니다. 두 진술을 구원의 절차로 바꾸기 전에 각각의 질문을 확인하세요.',
+'3:24의 선물이라는 설명은 3:27의 자랑할 수 없다는 결론을 뒷받침합니다. 3:29에서는 이 결론을 한 민족 안에만 가둘 수 있는지 묻습니다.',
+'창세기 15장의 인정이 17장의 할례 명령보다 앞섭니다. 로마서 4:11에서 할례가 이미 받은 의를 확증한다는 시간 순서가 중요합니다.',
+'한 사람을 통해 많은 이에게 결과가 미친다는 구조는 비슷합니다. 15절은 은혜가 더욱 넘쳤다고 말하며 두 결과의 크기를 단순히 같게 보지 않습니다.',
+'6:4의 새로운 삶은 6:13에서 몸을 어떻게 사용할지에 관한 명령으로 이어집니다. 은혜 이후의 행동이 무의미하다는 결론은 이 연결을 끊습니다.',
+'7:12는 계명을 선하다고 평가합니다. 7:13에서는 죄가 선한 것을 이용합니다. 이 구분은 화자의 생애 시점을 결정하기 전에도 관찰할 수 있습니다.',
+'8:15의 양자의 영과 8:23의 몸의 속량을 기다리는 모습이 함께 나옵니다. 탄식은 소망을 기다리는 사람에게도 나타납니다.',
+'9:6은 약속이 실패했는지를, 11:1은 하나님이 자기 백성을 버리셨는지를 묻습니다. 선택에 관한 결론이 두 질문에 어떻게 답하는지 점검하세요.',
+'보냄, 전파, 들음, 믿음, 부름 순으로 정리할 수 있습니다. 10:12의 구별 없음은 전달 대상을 한 민족으로 한정할 근거를 약화합니다.',
+'11:18에서 가지를 지탱하는 쪽은 뿌리입니다. 접붙임을 자랑하는 태도는 20절의 두려워하라는 경고와 충돌합니다.',
+'12:18은 화평을 추구할 책임과 상대방의 반응까지 통제할 수 없다는 한계를 함께 보여 줍니다. 자신의 행동으로 옮길 수 있는 제안을 적어 보세요.',
+'13:4에서 언급된 선을 위한 역할과 13:10의 해를 끼치지 않는 사랑을 비교하세요. 특정 정책을 평가하려면 실제 영향에 관한 별도 근거도 필요합니다.',
+'14:3은 업신여김과 판단을 각각 경계합니다. 식사를 선택할 자유를 주고 그 선택을 신앙의 서열로 삼지 않는 방안을 생각해 볼 수 있습니다.',
+'15:7의 기준은 그리스도가 받아들이신 방식입니다. 15:9부터 이어지는 열방의 찬양은 식탁에서 서로 받는 일이 어떤 공동체를 지향하는지 보여 줍니다.',
+'16:3의 동역자와 16:5의 집에서 모이는 교회는 본문에 명시됩니다. 현대의 직책과 권한까지 동일했다고 보려면 추가 사료가 필요합니다.'
+]
+function romStudy(i){
+ if(!romUnits[i])return
+ if($('pop').open)$('pop').close()
+ frame(6)
+ const [title,topic,ids,observe,ask]=romUnits[i]
+ const links=ids.split(' ')
+ const primary=links.find(id=>id.startsWith('5.'))
+ $('m').innerHTML='<article class="landing box" lang="ko">'+btn('study','← 신학 교육')+
+ '<h1>로마서 연구</h1><label>장별 탐구 <select id="romUnit">'+romUnits.map(([t],j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+(j+1)+'장 · '+t+'</option>').join('')+'</select></label>'+
+ '<h2>'+title+'</h2><small>'+topic+' · 본문 관찰</small><p>'+observe+'</p>'+refChips(links)+
+ '<p>'+btn('go:'+primary,'본문과 원어 열기')+'</p>'+
+ (i===0?'<details open><summary>심화 · 하나님의 의</summary><p>하나님의 신실하심에 초점을 두면 약속을 지키시는 분이 누구인지 묻게 됩니다. 믿는 이가 얻는 의에 초점을 두면 그 의가 누구에게 어떻게 주어지는지 묻게 됩니다. 두 질문이 함께 성립할 가능성도 검토하세요.</p>'+refChips(['5.3.3','5.3.26','5.4.5','61.2.4'])+'<p>하박국 2장과 갈라디아서 3장에서 인용 앞뒤를 읽고, 각각 어떤 문제에 답하는지 비교하세요. 같은 단어가 반복된다는 사실만으로 문맥의 차이가 사라지지는 않습니다.</p></details>':'')+
+ '<h3>스스로 설명하기</h3><p>'+ask+'</p><details><summary>막히면 확인할 단서</summary><p>먼저 '+ref(primary)+'을 읽고 중요한 동사 하나에 표시하세요. 그 동사의 주어를 찾고 다른 성구에서 같은 주어가 어떤 일을 하는지 살펴보세요.</p></details><details><summary>내 설명과 비교하기</summary><p>'+romFeedback[i]+'</p></details><h3>연구 기록</h3><p>읽기 화면의 필기에 근거 구절 두 곳, 자신의 해석, 아직 설명하지 못한 반례를 남기세요.</p>'+btn('rom:'+((i+1)%16),i===15?'1장으로':'다음 장 →','hit')+'</article>'
+ $('romUnit').onchange=e=>romStudy(+e.target.value)
+ window.scrollTo(0,0)
+}
 function study(i){
  if($('pop').open)$('pop').close()
  frame(6)
  const links=lessons.map(([title],j)=>btn('study:'+j,(read('study.done.'+j,false)?'✓ ':'')+(j%2+1)+'강　'+title,'hit'+(i===j?' primary':'')))
- let html='<small>GOOD MIND SOCIETY　 /　 한국어</small><h1>신학 교육</h1>'
+ let html='<small>GOOD MIND SOCIETY　 /　 한국어</small><h1>신학 교육</h1>'+btn('rom:0','로마서 연구 · 16장과 신학 주제','hit')
  if(!lessons[i]){
  html+='<p>성경의 장과 절을 찾을 수 있다면 시작할 수 있습니다. 각 과정은 1강부터 순서대로 읽어 보세요.</p><h2>성경신학</h2>서로 다른 시대의 본문에서 약속이 어떻게 이어지는지 추적합니다.'+links.slice(0,2).join('')+'<h2>역사신학</h2>초대교회의 논쟁과 공의회 문서를 읽고 교리 용어가 생긴 이유를 설명합니다.'+links.slice(2).join('')
  }else{
