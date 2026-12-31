@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZK/cHcuYaXOKxoWtBSGXdPWFN9bAkeoDtZm8LdiVNE4='; style-src 'sha256-aWFmzPBEVoe5UL1J9LVd0r2S2LH+GaqCaKg03TAxpd4='; connect-src 'self'; worker-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>The Book I love</title>
+<!doctype html><html lang="en"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rk8QBO7G8IVNplXSp9R0WiDD0xLpK+/lxnZrkPZ4buw='; style-src 'sha256-nplNrIV2CFp46v++vqYn+XFD52b94p9mTU2W4tgyrmQ='; connect-src 'self'; worker-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><title>The Book I love</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fafaf7;color:#203c38;font:15px/1.6 Arial,sans-serif;word-break:keep-all}header{background:white;border-bottom:1px solid #e2e6df}main,nav{width:min(1100px,92%);margin:auto}nav,.row,.bar,button{display:flex;align-items:center;gap:10px}nav{height:76px;gap:30px}button,select,input,textarea{font:inherit;color:inherit;cursor:pointer;border:1px solid #dde2db;border-radius:9px;background:white;padding:9px 14px}button{justify-content:center}button:hover,select:hover{background:#edf4ef;border-color:#74a399}nav button,.plain{background:none;border:none;padding:6px 2px}nav button{height:100%;color:#6b7773;border-radius:0;border-bottom:3px solid transparent}nav .on{border-color:#196858;color:#196858;font-weight:bold}.brand{margin-right:auto;font:bold 22px Georgia,serif;letter-spacing:-1px;color:#154f45}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.brand svg{width:32px;height:32px}main{padding:34px 0 70px}.label,small{color:#52736b;font-size:13px}.label{font-weight:bold;letter-spacing:2px}h1,h2,h3,p{margin:0}h1{font: bold 48px/1.4 Georgia,serif;letter-spacing:-2px;margin:12px 0 5px}h1 span{font:italic 30px Georgia;color:#668178;letter-spacing:0}p{color:#5b6f68}.primary{background:#175c50;color:white;border:none;padding:13px 21px;font-weight:bold}.primary:hover{background:#10453c}.bar{justify-content:space-between;flex-wrap:wrap;margin:32px 0 17px}h2{font-size:22px;letter-spacing:-.7px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.current b,.active{background:#205f53;color:white}.row{flex-wrap:wrap}.grid.read{grid-template-columns:1fr 1fr;margin:18px 0}.verse{font:21px/1.85 Georgia,serif;margin-top:12px;overflow-wrap:anywhere}.word{cursor:pointer;border-radius:4px}.word:hover,.picked{background:#f5dfae;color:#553914}.box{margin-bottom:12px;background:white;border:1px solid #e0e5de;border-radius:13px;padding:18px;min-width:0}.read .box{margin:0;padding:23px}.tag{font-size:13px;color:#1d6655;font-weight:bold}.tag span{color:#78857f;font-weight:400;margin-left:8px}textarea,input{width:100%;cursor:text}textarea{min-height:130px;resize:vertical;margin:12px 0}.note{white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0}.muted,footer{color:#677b74;font-size:13px}footer{margin-top:36px}a{color:#226957}dialog{width:min(450px,94%);border:none;border-radius:18px;color:inherit;padding:24px}dialog::backdrop{background:#142e2d66}dialog .bar,main>.bar:first-child{margin-top:0}dialog p{margin:14px 0}.tools{margin:14px 0}.tools button{font-size:14px;padding:7px 12px}summary{cursor:pointer}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
@@ -228,6 +228,64 @@ article.landing.box #romWork textarea{width:100%}
 #depth .rdBody .refChips button{background:white;padding:6px 10px;border-radius:6px}
 @media(max-width:530px){#depth .rdItem>summary{grid-template-columns:1fr 20px;gap:3px}#depth .rdItem>summary span{grid-column:1/-1}}
 /* end-study-depth */
+.lab{margin:35px auto;max-width:1060px;word-break:keep-all;overflow-wrap:anywhere}
+.lab h1,.lab h2,.lab h3{font-family:Georgia,AppleMyungjo,serif;letter-spacing:-.04em}
+.lab h1{font-size:clamp(30px,5vw,52px);margin:12px 0}
+.lab em{font-weight:400;color:#93613d;font-size:70%}
+.lab small{color:#86552e;letter-spacing:.06em}
+.lab p{color:#526861;line-height:1.7}
+#labAreas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:24px 0}
+.lab button{background:#fff;border:1px solid #d8dfd6;color:#204b41;padding:11px 13px;border-radius:7px;font:inherit;cursor:pointer}
+.lab button:hover{border-color:#99623e}
+.lab button[aria-pressed=true]{background:#194f46;color:#fff}
+.labSplit{display:grid;grid-template-columns:minmax(210px,26%) minmax(0,1fr);gap:24px}
+#labTopics button,#labRelated button{display:block;width:100%;text-align:left;margin-bottom:5px}
+#labContent{background:white;border:1px solid #d8dfd6;padding:clamp(14px,3vw,28px);border-radius:14px}
+.lab h2{font-size:26px;margin:7px 0 18px}
+.labFeature{background:#edf3ec;padding:20px;border-radius:10px;scroll-margin-top:100px}
+.lab h3{font-size:24px;margin:6px 0 12px}
+.labFeature>button{background:#194f46;color:white}
+#labBooks{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:5px}
+#labBooks strong{grid-column:1/-1;padding:10px 0}
+#labBooks button{padding:7px 3px;font-size:13px}
+#labBooks .labPublished{border:2px solid #976844}
+.lab footer{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:25px 0}
+@media(max-width:680px){#labAreas,#labTopics{display:grid;grid-template-columns:1fr 1fr;gap:4px}.labSplit{display:block}.lab button{font-size:13px;padding:9px 6px}#labTopics{margin-bottom:15px}#labTopics button{margin:0}#labBooks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+body.labDesktop main{width:97%;max-width:none;margin:0 auto;padding:10px 0}
+#wd{height:calc(100dvh - 116px);min-height:440px;display:flex;flex-direction:column;gap:9px;color:#193e36}
+#wd button,#wd select{font:inherit;min-height:30px;padding:4px 9px;background:#fff;border:1px solid #d5dfd7;border-radius:6px;color:inherit;cursor:pointer;white-space:nowrap}
+#wd button:disabled{opacity:.35;cursor:default}
+#wd button[aria-pressed=true],#wd #wNew{background:#194f46;color:#fff;border-color:#194f46}
+#wd button:hover:not(:disabled){border-color:#96663e}
+.wBar,#wTabs,#wModes,.wHead,.wTools{display:flex;align-items:center;gap:6px;font-size:13px}
+.wBar,.wTools{flex-wrap:wrap}
+.wBar strong{margin:0 7px}
+#wStatus{margin-left:auto;color:#7b5430;font-size:12px}
+#wTabs{overflow-x:auto;flex-shrink:0;padding:0 0 3px}
+#wGrid{display:grid;gap:9px;position:relative;flex:1;min-height:0;background:#e7ece6;border-radius:12px;padding:6px;grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(0,1fr)}
+#wGrid.mode1,#wGrid.mode2{grid-template-columns:repeat(2,minmax(0,1fr))}
+#wGrid .wPane:only-child{grid-column:1/-1}
+.wPane{border:1px solid #c8d3ca;border-radius:9px;overflow:hidden;min-height:0;background:white;display:flex;flex-direction:column}
+.wPane.current{border-color:#286958;box-shadow:0 0 0 1px #286958}
+.wHead{padding:6px 9px;background:#f4f6f1}
+.current .wHead{background:#dcebe3}
+.wHead strong{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#wd .wHead button{background:transparent;font-size:19px;line-height:1;padding:3px 8px;border-color:transparent}
+.wTools{padding:6px 10px;border-bottom:1px solid #edf1ec;gap:4px}
+#wd .wTools select{font-size:12px;max-width:100%;padding:2px 4px}
+.wBody{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;position:relative;padding:12px clamp(14px,2vw,30px);font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+.wBody small{color:#84572e}
+.wBody h2{font-family:Georgia,AppleMyungjo,serif;line-height:1.35;margin:4px 0 10px}
+.wBody h3{font-size:16px;margin:12px 0 4px}
+.wBody p{margin:6px 0}
+.wBody textarea{width:100%;height:98%;padding:12px;font:inherit}
+.wVerse{display:flex;align-items:baseline;gap:8px;padding:6px;border-radius:5px}
+.wVerse.chosen{background:#faf0d8}
+#wd .wVerse button{color:#93571b;font-size:12px;background:transparent;border:0;padding:0 2px;min-width:22px}
+#wd .wBody div>button{font-size:13px;margin:2px}
+#wGrid.mode3 .wPane{position:absolute;width:68%;height:74%;box-shadow:0 10px 24px #183d3333}
+.mode3 .wHead strong{cursor:move;touch-action:none;user-select:none}
+@media(max-width:699px){#wd{height:calc(100dvh - 155px)}.wBar strong{display:none}#wd .wBar button{padding:4px 7px}.wBar,#wModes{gap:3px}.wBody{font-size:15px}}
 </style></head><body>
 <header><nav id="nav"></nav></header><main><section id="m"></section><p id="msg" role="status"></p><footer><div id=credits></div><button class=plain data-act="x:about">Good Mind Society · Good Mind Society ›</button><details><summary id=sourceTitle>본문 및 사전 출처</summary><p>TAHOT · <a href="https://STEPBible.github.io/STEPBible-Data/">STEPBible.org</a> · Tyndale House, Cambridge · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adapted for offline reading. L/Q/R/V readings, without X additions, cantillation, meteg or segmentation marks. Psalm headings precede verse 1. English glosses and morphology codes from TAHOT. 구약은 히브리어·아람어 읽기 본문이며 절 번호는 번역본 기준입니다. 번호가 다르면 단어 창에 MT 번호를 병기합니다.</p><p>Cross references · <a href="https://www.openbible.info/labs/cross-references/">OpenBible.info</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a> · 2026-12-21 · 344,799 links sorted by votes, compressed and indexed. 관주는 독서 참고용이며 해석의 일치를 뜻하지 않습니다.</p><p>구약 39권 · Scrollmapper KorRV, BBE, ChiUn (OpenCC 간체 변환, pypinyin 자동 병음) · <a href="https://ebible.org/spavbl/">Versión Biblia Libre</a>. 번역본마다 절 구분이 다를 수 있습니다. 한국어 시 72:20, 사 30:2, 사 48:2, 렘 21:2, 겔 24:5는 앞 절과 함께 읽어 주세요.</p><p>개역성경 · 화합본(간체 변환) <a href="https://github.com/scrollmapper/bible_databases">Scrollmapper</a> / <a href="https://github.com/thiagobodruk/bible">Bible in Basic English</a>. 병음은 자동 변환으로 오류가 있을 수 있습니다.</p>Scripture quotations from The Greek New Testament: SBL Edition. <a href="https://sblgnt.com/license/">CC BY 4.0</a> · Copyright © 2010 Society of Biblical Literature and Logos Bible Software. <a href="https://github.com/morphgnt/sblgnt">MorphGNT: SBLGNT Edition</a>, J. K. Tauber, ed. (2017), 형태 및 원형 자료와 가공본 <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. <a href="https://github.com/openscriptures/strongs">Strong’s Greek Dictionary</a> · KJV 용례는 원형 철자에 따른 후보입니다.</details><details><summary id=termsTitle>VBL 2025 및 내장 사전 이용 조건</summary>
 <p>Versión Biblia Libre © 2025 Jonathan Gallagher. Translation by Jonathan Gallagher y Shelly Barrios de Avila. Contributors Gustavo Sanabria y Rebekah Põldaas. <a href="https://ebible.org/spavbl/copyright.htm">eBible.org</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. 구약과 신약 본문을 수록하고 각주와 편집 기호를 제거하여 장절별로 재구성했습니다. 해당 가공 본문에도 같은 라이선스를 적용합니다. 원저자가 이 편집본을 보증하지 않습니다.</p>
@@ -449,12 +507,12 @@ show=[...new Set(show)].slice(0,4);if(!show.length)show=[lang];else if(read('nt.
 function ref(s){let [b,c,v]=s.split('.');return books[b]+' '+c+':'+v}
 function btn(action,label,cls='',extra=''){return '<button data-act="'+action+'" class="'+cls+'" '+extra+'>'+label+'</button>'}
 function modal(title,body){$('hoverNote').hidden=true;$('addRange').hidden=true;$('pop').innerHTML='<div class=bar><h2>'+esc(title)+'</h2>'+btn('close',''+T(5)+'')+'</div>'+body;if(!$('pop').open)$('pop').showModal();$('pop').scrollTop=0}
-function frame(i){
+function frame(i){document.body.classList.remove('labDesktop');
  countTime();commit();editing=null;kind=0;$('m').oninput=null
  $('addRange').hidden=true;$('hoverNote').hidden=true;
  document.body.classList.toggle('frontPage',i===7)
  document.body.classList.toggle('parallelPage',i===1&&mode);page=i;seq++;$('msg').textContent=''
- $('nav').innerHTML=btn('main',I('book')+'<span>'+T(6)+'<small class=org>Good Mind Society</small></span>','brand')+btn('main',tr('홈','Home','首页','Inicio'),i===7?'on':'')+[tr('성경 목차','Books','目录','Libros'),''+T(8)+'',''+T(9)+''].map((t,j)=>btn(['home','resume','notes'][j],I(['book','book','note'][j])+t,j===i?'on':'')).join('')+btn('x:guide',labels()[3],i===3?'on':'')+btn('x:today',labels()[4],i===4?'on':'')+btn('study',studyName(),i===6?'on':'')+btn('guide',''+T(10)+'')+picker()
+ $('nav').innerHTML=btn('main',I('book')+'<span>'+T(6)+'<small class=org>Good Mind Society</small></span>','brand')+btn('main',tr('홈','Home','首页','Inicio'),i===7?'on':'')+[tr('성경 목차','Books','目录','Libros'),''+T(8)+'',''+T(9)+''].map((t,j)=>btn(['home','resume','notes'][j],I(['book','book','note'][j])+t,j===i?'on':'')).join('')+btn('x:guide',labels()[3],i===3?'on':'')+btn('x:today',labels()[4],i===4?'on':'')+btn('lab',tr('성경연구실','Bible Lab','圣经研究室','Bible Lab'),i===6?'on':'')+btn('guide',''+T(10)+'')+picker()
 }
 let homeOld=null;function home(){
  frame(0)
@@ -596,6 +654,8 @@ document.addEventListener('click',async e=>{
   break}
  case 'main':welcome();break
  case 'rom':romStudy(n);break
+ case 'windows':labWindows();break
+ case 'lab':labHome();break
  case 'study':study(n);break
  case 'finish':{const key='study.done.'+n;if(write(key,!read(key,false)))study(n);else $('msg').textContent=T(92);break}
  case 'term':{const data=await catalog(),idx=data.findIndex(a=>a[0][0]===arg);if(idx>=0&&target.isConnected){modal(labels()[3],action('entry'+idx,arg));await entry(idx)}break}
@@ -1904,15 +1964,16 @@ function romStudy(i){
  const [title,topic,ids,observe,ask]=romUnits[i]
  const links=ids.split(' ')
  const primary=links.find(id=>id.startsWith('5.'))
- $('m').innerHTML='<article class="landing box" lang="ko">'+btn('study','← 신학 교육')+
+ $('m').innerHTML='<article class="landing box" lang="ko">'+btn('lab','← 성경연구실')+
  '<h1>로마서 연구</h1><label>장별 탐구 <select id="romUnit">'+romUnits.map(([t],j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+(j+1)+'장 · '+t+'</option>').join('')+'</select></label>'+
  '<h2>'+title+'</h2><small>'+topic+' · 본문 관찰</small><p>'+observe+'</p>'+refChips(links)+
  '<p>'+btn('go:'+primary,'본문과 원어 열기')+'</p>'+
- researchPanel(i)+
+ '<section id=route></section>'+researchPanel(i)+
  (i===0?'<details open><summary>심화 · 하나님의 의</summary><p>하나님의 신실하심에 초점을 두면 약속을 지키시는 분이 누구인지 묻게 됩니다. 믿는 이가 얻는 의에 초점을 두면 그 의가 누구에게 어떻게 주어지는지 묻게 됩니다. 두 질문이 함께 성립할 가능성도 검토하세요.</p>'+refChips(['5.3.3','5.3.26','5.4.5','61.2.4'])+'<p>하박국 2장과 갈라디아서 3장에서 인용 앞뒤를 읽고, 각각 어떤 문제에 답하는지 비교하세요. 같은 단어가 반복된다는 사실만으로 문맥의 차이가 사라지지는 않습니다.</p><h3>두 주석을 따라 읽기</h3><p><b>① 의와 구원은 어떻게 연결될까?</b><br>이사야 46:13에서 서로 가까이 놓인 두 약속을 찾아보세요. 이 평행 관계는 하나님의 의를 사람을 구하시는 행동으로 이해할 단서를 줍니다.</p>'+refChips(['49.46.13','49.51.5'])+'<small>NIV 적용주석 로마서 · 66쪽</small><p><b>② 의는 누구의 것이며 누가 받는가?</b><br>로마서 3:26에서 의롭다고 선언하는 분과 그 선언을 받는 사람을 나누어 적으세요. 빌립보서 3:9에서는 의의 출처를 표시하세요. 이렇게 구분한 뒤 1:17의 짧은 표현이 어디까지 말하는지 판단해 보세요.</p>'+refChips(['5.3.26','10.3.9'])+'<small>WBC 로마서 상 · 151–153쪽</small><p>위 질문은 두 주석의 논의를 바탕으로 구성했습니다. 두 자료가 서로 반대되는 입장을 취한다고 전제하지 마세요.</p></details>':'')+
  romBench(i)+'<h3>스스로 설명하기</h3><p>'+ask+'</p><details><summary>막히면 확인할 단서</summary><p>먼저 '+ref(primary)+'을 읽고 중요한 동사 하나에 표시하세요. 그 동사의 주어를 찾고 다른 성구에서 같은 주어가 어떤 일을 하는지 살펴보세요.</p></details><details><summary>내 설명과 비교하기</summary><p>'+romFeedback[i]+'</p></details>'+btn('rom:'+((i+1)%16),i===15?'1장으로':'다음 장 →','hit')+'</article>'
  romBind(i)
  depthBind(i)
+ labRoute(i)
  $('romUnit').onchange=e=>romStudy(+e.target.value)
  window.scrollTo(0,0)
 }
@@ -1925,7 +1986,7 @@ function romBench(i){
  return '<details><summary>원어 용례 · '+form+' → '+lemma+'</summary><p>원형 '+lemma+' · '+romDepth[i].tokens.map(([f,m])=>f+' '+romMorph(m)).join(' / ')+'</p><p>같은 원형의 다른 용례를 찾아 주어와 목적어를 비교하세요. 형태 표지만으로 신학적 의미를 확정할 수 없습니다.</p>'+cxLookupButton(lemma,'성구사전에서 '+lemma+' 찾기')+'</details>'+
  '<details id=romWork><summary>연구 노트와 복습 계획</summary><p>이 브라우저에 별도로 저장됩니다. 기존 필기 백업과 별개이므로 기기를 옮기기 전에 내려받으세요.</p>'+
  romFields.map((t,n)=>'<p><label>'+t+'<br><textarea id=rf'+n+' rows="'+(n===4?1:3)+'" cols=26></textarea></label></p>').join('')+
- '<label><input type=checkbox id=rDone> 내 설명 검토 완료</label>　<label><input type=checkbox id=rStar> 다시 읽기</label><p><label>복습일 <input type=date id=rDate></label></p><small role=status id=rStatus></small><p><button id=rExport>전체 연구 기록 내려받기</button></p></details>'+
+ '<label><input type=checkbox id=rDone> 내 설명 검토 완료</label>　<label><input type=checkbox id=rStar> 다시 읽기</label><p><label>복습일 <input type=date id=rDate></label></p><small role=status id=rStatus></small><p><button id=rExport>장별 노트 내려받기 (근거 제외)</button></p></details>'+
  '<details><summary id=rPlan></summary><p><label>주제·태그 검색 <input id=rFilter type=search size=15></label></p><label><input type=checkbox id=rOnly> 다시 읽기만</label><div id=rList></div></details>'
 }
 function romBind(i){
@@ -1949,7 +2010,7 @@ function romBind(i){
  }
  $('rOnly').onchange=$('rFilter').oninput=plan
  $('romWork').oninput=()=>{
-  const data={values:fields.map(el=>el.value),done:$('rDone').checked,star:$('rStar').checked,date:$('rDate').value}
+  const data={...romSaved(i),values:fields.map(el=>el.value),done:$('rDone').checked,star:$('rStar').checked,date:$('rDate').value}
   $('rStatus').textContent=write(romStore(i),data)?'이 기기에 저장됨':'저장 실패 · 입력을 복사한 뒤 이동하세요.'
   plan()
  }
@@ -2019,7 +2080,7 @@ function study(i){
  if($('pop').open)$('pop').close()
  frame(6)
  const links=lessons.map(([title],j)=>btn('study:'+j,(read('study.done.'+j,false)?'✓ ':'')+(j%2+1)+'강　'+title,'hit'+(i===j?' primary':'')))
- let html='<small>GOOD MIND SOCIETY　 /　 한국어</small><h1>신학 교육</h1>'+btn('rom:0','로마서 연구 · 16장과 신학 주제','hit')
+ let html=btn('lab','← 성경연구실')+'<small>GOOD MIND SOCIETY　 /　 한국어</small><h1>신학 교육</h1>'+btn('rom:0','로마서 연구 · 16장과 신학 주제','hit')
  if(!lessons[i]){
  html+='<p>성경의 장과 절을 찾을 수 있다면 시작할 수 있습니다. 각 과정은 1강부터 순서대로 읽어 보세요.</p><h2>성경신학</h2>서로 다른 시대의 본문에서 약속이 어떻게 이어지는지 추적합니다.'+links.slice(0,2).join('')+'<h2>역사신학</h2>초대교회의 논쟁과 공의회 문서를 읽고 교리 용어가 생긴 이유를 설명합니다.'+links.slice(2).join('')
  }else{
@@ -2084,7 +2145,364 @@ function restoreExtra(p){if(!write('nt.inks',p.mergedInk))return false;inks=p.me
 
 credits()
 welcome()
-if(location.hash==='#concordance')cxOpen()
+const labUnits=[[[1, "부르심과 아들", "5.16.26", "편지 양끝에서 믿음의 순종이 누구를 향하는가"], [8, "감사와 방문", "5.15.23", "방문의 지연과 선교 경로를 대조하라"], [16, "복음의 능력", "5.10.12", "먼저라는 순서와 차별 없음이 양립하는가"], [17, "의의 계시", "5.3.21", "나타남의 시점과 율법의 증언을 구별하라"], [18, "진노의 계시", "5.1.17", "같은 계시 동사의 주어와 출처를 대조하라"], [24, "세 번의 넘겨주심", "5.2.1", "고발을 듣던 독자가 심판자가 되는 지점을 찾으라"]], [[1, "심판자의 모순", "5.14.10", "심판대 앞에서 판단자의 위치를 비교하라"], [6, "행위와 심판", "5.3.20", "판단의 기준과 의롭다 함의 수단을 구별하라"], [12, "율법과 양심", "5.9.1", "양심이 증언하는 내용은 같은가"], [17, "교사와 위선", "5.3.2", "말씀을 맡은 특권에 따르는 책임을 찾으라"], [25, "마음의 할례", "5.4.11", "표지와 실재의 시간 순서를 따져 보라"]], [[1, "반론과 신실함", "5.9.6", "약속의 실패라는 반론에 어떻게 답하는가"], [9, "연쇄 인용", "5.2.1", "고발의 대상이 어디까지 확대되는가"], [21, "의와 속량", "5.1.17", "믿음의 주체를 명시하는 표현을 찾으라"], [27, "자랑의 배제", "5.4.2", "아브라함은 반례가 되는가"]], [[1, "삯과 선물", "5.11.6", "은혜와 행위를 대조하는 논리를 비교하라"], [9, "할례 이전", "5.2.29", "소속의 기준이 어떻게 재구성되는가"], [13, "약속과 율법", "5.9.8", "약속의 자녀를 규정하는 방식을 비교하라"], [17, "죽은 자를 살리심", "5.8.11", "아브라함의 신뢰가 부활 신앙으로 연결되는 근거를 찾으라"]], [[1, "평화와 소망", "5.8.24", "보이지 않는 것을 기다리는 근거를 찾으라"], [6, "원수와 화해", "5.12.20", "받은 화해와 원수 대접의 관계를 논증하라"], [12, "아담과 죽음", "5.7.9", "계명 이전의 죄를 어떻게 설명하는가"], [15, "선물의 비대칭", "5.6.1", "은혜의 초과가 어떤 반론을 유발하는가"]], [[1, "세례와 연합", "5.8.11", "현재의 새 삶과 미래 부활을 구별하라"], [12, "몸을 드림", "5.12.1", "누구에게 무엇을 드리는가"], [15, "두 주인", "5.7.6", "섬김의 대상과 방식이 어떻게 바뀌는가"]], [[1, "결혼의 비유", "5.6.4", "죽는 주체가 비유와 적용에서 어떻게 달라지는가"], [7, "계명과 욕망", "5.13.9", "탐심 금지가 사랑의 명령과 만나는 지점을 찾으라"], [14, "분열된 나", "5.8.2", "포로와 해방의 언어만으로 화자의 신원을 정할 수 있는가"]], [[1, "정죄에서 해방으로", "5.7.24", "탄식의 질문에 누가 답하는가"], [12, "양자의 영", "5.9.4", "두 양자 표현이 지칭하는 집단을 구별하라"], [18, "세 겹의 탄식", "5.5.3", "고난에서 소망으로 나아가는 근거를 비교하라"], [28, "소명과 형상", "5.12.2", "선을 성공으로 환원하면 어떤 긴장이 생기는가"], [31, "끊을 수 없는 사랑", "5.9.3", "끊어짐을 말하는 두 문장의 수사적 기능을 비교하라"]], [[1, "이스라엘을 위한 슬픔", "5.11.1", "바울 자신의 소속이 어떻게 논거가 되는가"], [6, "약속의 자녀", "5.4.16", "약속과 혈통의 범위를 비교하라"], [14, "긍휼과 반론", "5.11.32", "긍휼의 대상에 관한 두 진술을 함께 읽으라"], [24, "남은 자", "5.11.5", "남은 자의 근거가 무엇인가"], [30, "걸림돌", "5.10.11", "같은 돌 인용에서 강조점이 어떻게 달라지는가"]], [[1, "열심과 의", "5.3.21", "율법의 증언과 목표를 구별하라"], [5, "가까운 말씀", "5.4.24", "부활을 믿는다는 고백의 내용을 비교하라"], [14, "들음과 응답", "5.1.5", "들음이 곧 순종을 보장하는가"]], [[1, "은혜와 남은 자", "5.9.27", "소수의 존재로 무엇을 입증할 수 있는가"], [11, "접붙임", "5.14.3", "이방인의 자랑과 형제 멸시의 공통 전제를 찾으라"], [25, "비밀과 긍휼", "5.15.9", "민족들이 하나님을 찬송하는 이유를 찾으라"], [33, "송영", "5.12.1", "긍휼의 논의가 어떻게 권면으로 이어지는가"]], [[1, "산 제사", "5.6.13", "몸과 지체가 가리키는 범위를 비교하라"], [3, "한 몸과 은사", "5.15.1", "능력이 큰 사람의 책임을 찾으라"], [9, "진실한 사랑", "5.13.8", "사랑이 요구하는 구체적 행위를 대조하라"], [14, "원수와 평화", "5.13.4", "보복과 공적 권한의 주체를 구별하라"]], [[1, "권세와 양심", "5.12.19", "진노를 집행하는 주체의 차이를 검토하라"], [8, "사랑의 빚", "5.14.15", "음식 선택이 사랑을 위반하는 조건을 찾으라"], [11, "깨어날 때", "5.8.23", "구원의 현재와 미래를 구별하라"]], [[1, "서로 받음", "5.15.7", "받아들임의 모범은 누구인가"], [13, "걸림돌과 공동체", "5.12.18", "평화를 위해 포기할 수 있는 권리를 특정하라"], [20, "확신과 양심", "5.2.15", "양심의 증언과 믿음의 확신은 같은가"]], [[1, "강한 자의 책임", "5.14.1", "약한 이를 받는 목적을 비교하라"], [7, "열방의 찬양", "5.1.16", "유대인과 이방인의 순서가 사라지는가"], [14, "제사장과 선교", "5.12.1", "제물로 묘사되는 대상을 구별하라"], [22, "예루살렘과 서바나", "5.1.13", "방문 계획에 연보가 미치는 영향을 추적하라"]], [[1, "뵈뵈의 추천", "5.12.13", "환대의 일반 명령이 어떻게 구체화되는가"], [3, "동역자 인사", "5.12.5", "한 몸의 비유를 인물 관계로 설명하라"], [17, "분열 경계", "5.14.1", "의견 차이와 분열을 구별하는 기준을 세우라"], [21, "발신자 쪽 인사", "5.1.1", "편지의 화자와 기록자를 구별하라"], [25, "송영과 비밀", "5.1.5", "믿음의 순종이 편지를 어떻게 감싸는가"]]],labPacks=["671ca97cd626c4cbd1b249ef2b86083a18eee11cdf9123769d2ab516a649445c", "75208706817d800b9bccb87648fdf6812fa6a98d264db0854731c7907c35fed5", "aef329476c659df00d555ef6e7f37a96bde5ea6a11dc569cd13539061842b000", "07951893f889da6dec44e1e704120ef4deabad42c395c29d9efe9a540c33a1e5", "3236ea582fddcdd20517099b6cdab2e9902ae0100cd62a8d2484114a42d42d04", "dd726bd00b7664f50fd22f26fe0119316c54334b25140fbd2f47b9685330e7d9", "3acaffa8bb31e4d5624a611c6c053292d902a7f91b889a1d5fcf62af1f36e827", "f52812817457802f5bba1f66aac91cfc50ea4a42e1e29a3f6e90b81eb61a94d0", "69244850ba884e9aed213aeaab041c03c7540bde0e943eade546ee54cc25253f", "3388d896bf0ff4d1d9a6c0cee3ad3a9f15714404374ce6efe28be6f981bfab8f", "5fa4c372520cda339283243bcb0b7cb0d1b700bac45d100cefab9797fcc0c7f6", "36aa5fc43382a7ca753b60afed9e89e2b632b7f6d9f594bb2327a21ce48827d4", "1a77a51344f1563ed5c1564c6c8035548557619b5805c86e2ebdf53a5ae20333", "25f492da97b465ff7c6d19bbe255b2d08346a05bf1cbbdae87bae87f6e2570b8", "65505343f349ed16fffa9a28afc6691fa8c53216268fa71f1ba3d96903958c75", "78bd1e6274cf7fc285f395204839250332691eeb49214084e42475c4fdcfb739", "b8dac5b3e87fc5711cec669f642c9be4b201464240e0d9b3c81c07f1d22936d7", "e04969053ad4b7722f169ac5a56bdee16aad9da2503a1a88b6494aac49f9a719", "dcf17f1ac724c9406172cd52d751f917dc825c0c01635e454648ee707a3bdbe7", "2c3bc83c84b49999adb90bcd57e2f5fe0d6996bed4c592641415f5bf0bf47ac3", "141af729bc71512d71d6eba8af8a40f463a854fb7d106e1b3f9c982a61359598", "7db6a4bd2f27fb5db5366812dd89c311120af6d91252347ba5f66ecf1d9e5169", "72dee4328375aefc42ebbe83cc1064cbb0dd8a0752964d38277ae291a6574ff7", "43e3130edc5f0581a6091b6583bf8d1e44131a4ea166c339b06d10af6b5bc42d", "04e30989e1c4d231ede0bc19f6f94ef60453e13026ef3d748d140287f1239999", "d7af0f6bee9e6707187a12a0fa3fdd5ea65e4823e617f071997e904f266162b4", "ad4dd338858b21b39c336dd385d67e5a5efa3ace246109ec5b05362b96724548", "8c8650d09e7c6e0becc0595de747aa4cfd82eed0287326a613ed5e87c1e7a61b", "a0e7221afa69ecf13f2a3561a068c006a97759a333336c57793730d6f6fb1c48", "c83918dc987518057052dc5061561f2c5bfb9b309e24f34f875fe361b214d32d", "197323028f55ff978438429ed3ae0618517a3e22ef52898c224120c42ba7cb99", "8cfa9830a7fe265128125f5618fb10457f22c12d228c3d07520cc06ab42bd647", "c0bfc2769ae88cf01d7b9bb687d79840ff68b487d5bdde6fa29ab411e995877a", "e078aa8f27a28588c3fdb822c5fd5eb0e5d74631175f4254e87e4ec6d30b4340", "424bac9fbc6147a668816138bf89e7c47b8e8f37ebc7588df88c1953978c9644", "0678592065094a70e748723585bfbde77baa14686da486d2cdce045775bf97ca", "3fb1138af8bd3591b8ccaae8d3d96e0d5392f6e9a4c8dda0ad2684b2cb4f9f1f", "d33fc7dc0252bcf9c36d5e755faf9652e77f650975ecb11ad5257eecd329ec63", "e1588b7cd739bbb41807956d2cf6157e5f28e0edbeeffe57d826c268778d2640", "bc0ce1ea3cf0df0f72896e290715b50179c45cf41150aa10d0fc8fabcdba37cb", "c2b8ecbf34fec29f92afb6bc341c9891f162e56470d2922c7f052449ef7be094", "e98e32cee76d116ab5cc430ff7fed96b2a2c82a9fd60d521fd85bdc517629503", "0633d3c8ef6db0a0d76c577a50399a55f8f44621ce9e05b94cb83c4679732931", "888547e227a1bdd0eb7c87b66e960dcb3aee7b51315bb4cda4802c8e3357afcd", "d8d13342f211649bc9f398d13e22b4bb96e486997754cd84223a8233a8c31434", "7fda5c8845aa86ef213e0c3de68dc8b5c11d2738b9b91ea35fc19f9f2ab905ab", "bc8db96bbe1c9b61c08e8a971433c22d01841386df247bb3808610e9aaad9e42", "ec7d0332ca295dc3d57bea40c4ec311a1dba5afdecac4acac07cdcbd8322d8d7", "010de35f6cfe6b3ad7a721d471110c7ea534a3df8b6068dfdf61d6961f7c07ac", "76a1e94a9c5409ad24ccae8cad4e39b41bd9df6fc439bcd705ec2971ee6b9e5d", "cc5302a391fa723c197ebba936f2e1e6b3b35983d425f6f06e438d42e5f721e8", "525f935681e73c5d2bc403e2e88edd566586c78585fc381763887c4eeab29626", "eadca590c5fca7d1952b67a92ef2f71e6f31b7b1df3a4056b8af07b51249c713", "bf013427accefbe25a6596e21e6ef8ef9c38b52ca956831fc99f6d9c914a36a9", "5e99801eab269cc41ae9e03e3c4980862b71ef8f10f0d2112c819d28cdf9b653", "d9027db8db7fa247cfdfed25aece5bbe76c9adce8e467ef6cbad489b896b216d", "d4b433183c244a7d94aebd79d03697aa56a49e17fe7a2431a64500b0ea5f878e", "9ed6f804bbd72ab6e9465cc411c7345490499a3057638e29c16366ea22adb8a4", "0b770803e3b9c13ffac107e14ee8a0a38b9c0497568ec99bfc9b06d1e4311239", "64defe3ba278306b7c8a46197c13c14633a72af0a9101203e5e57facc9eb8da1", "66a54dc0a9f0fdbab33865e99971d596ca0ac7a14e09594b01707b73bcd7a50d", "394227020ef1515dd61e122654f14670ad297c64770d3c7c9d696f6921156326", "e377525f59b795f6c46698a6289d1fbc5a3558357cd9e1eb27a87050ebedbe8f", "aefd955f5836cef4d983ba892ae3772a01858195c8ae0b388e08e4e9ad89edcf", "22734c7c5632ab2be6bb6bcb8c6dbefc38fe7117b69322a54c1dd666f7a577c5", "9d166cd3fd6906d800e68fdab466e64a1c744455edda2404d8d890767c56ac8f"];
+function labJump(){
+ const m=/^#lab\/Rom\.(\d+)\.(\d+)$/.exec(location.hash)
+ if(m&&valid.has('5.'+m[1]+'.'+m[2])){romStudy(+m[1]-1);$('lv').value=m[2];$('lv').onchange();$('route').scrollIntoView()}
+}
+function labRoute(i){
+ const c=i+1,start='5.'+c+'.',host=$('route')
+ host.innerHTML='<h3>문단과 연결 본문</h3><label>로마서 '+c+'장 <select id=lv></select></label> <a id=lUrl>이 절 링크</a><div id=lStudy></div><button id=lWin>윈도우에서 비교</button> <button id=lCite>근거로 연결</button>'
+ const sel=$('lv')
+ for(let v=1;v<=sizes[5][i];v++)sel.add(new Option(v+'절',v))
+ sel.value=i?String(romEvidence[i][0]).split('.').at(-1):'16'
+ if(!sel.value)sel.value='1'
+ function show(){
+  const v=+sel.value,id=start+v,rows=labUnits[i],j=rows.findLastIndex(r=>r[0]<=v),[a,title,target,why]=rows[j],end=(rows[j+1]?.[0]||sizes[5][i]+1)-1
+  $('lUrl').href='#lab/Rom.'+c+'.'+v
+  const out=$('lStudy')
+  out.innerHTML='<p><b>'+a+(a===end?'':'–'+end)+'절 · '+title+'</b></p>'+refChips([id])+'<p>비교 질문 · '+why+'</p>'+refChips([target])
+  if(!i&&[16,17].includes(v))out.innerHTML+='<h3>왜 복음을 부끄러워하지 않는가</h3><p>15절의 전도 의향에서 출발해 16절의 두 γάρ와 17절의 γάρ를 각각 “왜냐하면”으로 풀어 쓰세요. 부끄러워하지 않음 → 구원을 이루는 능력 → 하나님의 의의 계시가 차례로 앞 진술의 이유가 됩니다. 18절에도 같은 접속사가 나오지만 드러나는 대상은 진노입니다. 18절이 17절에만 붙는지, 구원이 필요한 이유 전체를 설명하는지 각각 논증하세요.</p><p>παντὶ τῷ πιστεύοντι는 믿는 이의 범위를, πρῶτον은 순서를 묻도록 합니다. 먼저라는 말이 우월한 자격이라면 3장 9절을 어떻게 설명해야 할까요?</p><p>ἐκ πίστεως εἰς πίστιν을 처음부터 끝까지 믿음이라는 강조로 읽을 때와 두 주체 사이의 이동으로 읽을 때 각각 어떤 말을 보충하게 됩니까? 전치사만으로 주체를 정하지 말고 3장 22절과 4장 24절에서 믿는 이를 표시하세요.</p><p>인용문에서 ἐκ πίστεως를 의인에 붙인 번역과 살 것이다에 붙인 번역을 각각 써 보세요. 하박국의 기다림과 바울의 구원 논증을 구별하고 갈라디아서의 율법 논쟁을 대조군으로 사용하세요.</p>'+refChips(['5.1.15','5.1.16','5.1.17','5.1.18','5.3.9','5.3.22','5.4.24','61.2.4','8.3.11'])
+  for(const [k,list] of labUnits.entries())for(const [n,t,to,q] of list)if(to.startsWith(start)&&+to.split('.')[2]>=a&&+to.split('.')[2]<=end){
+   const b=document.createElement('button');b.textContent='↩ '+kTo(k,n)+' · '+t+' → '+ref(to);b.title=q;b.onclick=()=>romStudyAt(k,n);out.append(b)
+  }
+  function kTo(k,n){return ref('5.'+(k+1)+'.'+n)}
+  function romStudyAt(k,n){romStudy(k);$('lv').value=n;$('lv').onchange();$('route').scrollIntoView()}
+  for(const [name,n] of [['이전 문단',rows[j-1]],['다음 문단',rows[j+1]]])if(n){
+   const b=document.createElement('button');b.textContent=name;b.onclick=()=>{sel.value=n[0];show()};out.append(b)
+  }
+  const hits=labHits(id)
+  if(hits.length){const d=document.createElement('details');d.innerHTML='<summary>연결된 주장 '+hits.length+'건</summary>';for(const x of hits){const b=document.createElement('button');b.textContent=x.anchor.q;b.onclick=()=>labOpenClaim(x);d.append(b)}out.append(d)}
+  $('lWin').onclick=()=>labWindows([id,target])
+  $('lCite').onclick=()=>labCite(i,id,lang)
+ }
+ sel.onchange=show;show()
+ labClaims(i)
+}
+function labCite(i,id,edition){
+ if(!$('lEvidence')||+$('romUnit').value!==i)romStudy(i)
+ $('romWork').open=true;$('lEvidence').open=true
+ $('lAddr').value=labAddress(id);$('lAlias').value=ref(id);$('lEdition').value=edition
+ $('lEvidence').scrollIntoView()
+}
+function labAddress(id){
+ const [b,c,v]=id.split('.')
+ return labCodes[(+b+39)%66]+'.'+c+'.'+v
+}
+function labParse(raw){
+ raw=raw.trim().replace(/^(요한복음|요|John|요일|요한일서|1John)\s*(\d+)\s*(?:장\s*|:)\s*(\d+)절?([-–]\d+)?$/i,(_,book,c,v,last)=>(/^(요일|요한일서|1John)$/i.test(book)?'1John':'John')+'.'+c+'.'+v+(last||''))
+ const m=/^(\w+)\.(\d+)\.(\d+)(?:[-–](\d+))?$/.exec(raw.trim())
+ if(!m||!labCodes.includes(m[1]))return
+ const b=(labCodes.indexOf(m[1])+27)%66,id=b+'.'+m[2]+'.'+m[3],end=m[4]||m[3]
+ if(valid.has(id)&&+end>=+m[3]&&valid.has(b+'.'+m[2]+'.'+end))return {id,end,pack:labPacks[b]}
+}
+function labClaims(i){
+ const key='tbil.evidence.v1',uid=()=>crypto.randomUUID(),doc=romStore(i)
+ let db=read(key,{claims:[],sources:[],edges:[]}),rev=db.rev
+ const box=document.createElement('details');box.id='lEvidence';$('romWork').append(box)
+ const select=(id,items)=>'<select id='+id+' aria-label="'+items[0]+'">'+items.map((t,j)=>'<option value="'+j+'">'+esc(t)+'</option>').join('')+'</select>'
+ box.innerHTML='<summary>주장과 근거 · 이 브라우저 전용</summary><p>위 노트에서 문장을 선택하세요. 선택이 없으면 해당 칸 전체를 사용합니다. 근거는 기존 내려받기에 포함되지 않습니다.</p>'+select('lField',romFields.slice(0,4))+select('lClass',['미분류','관찰','해석','적용'])+select('lOwner',['본인','학자','AI 제안'])+select('lReview',['초안','검토 중','검토함'])+'<button id=lNew>주장 등록</button><div id=lClaims></div><h3>선택한 주장에 근거 추가</h3>'+select('lKind',['성경','문헌'])+'<div id=lBible><label>장절 (John.3.16-18 또는 1John.3.16) <input id=lAddr size=17></label><label>표기 <input id=lAlias size=12></label>'+select('lEdition',[...versions.slice(0,4),'SBLGNT / TAHOT'])+'</div><div id=lBook hidden>'+['저자','서명','판 또는 연도','권','쪽 또는 절 제목','DOI 또는 URL'].map((t,n)=>'<label>'+t+' <input size=15 id=lb'+n+'></label>').join(' ')+'</div>'+select('lRel',['지지','반박','배경'])+select('lForm',['요약','직접 인용'])+'<label><input type=checkbox id=lChecked> 위치 확인</label><button id=lAdd>근거 추가</button><p id=lMsg role=status></p><div id=lReverse></div>'
+ $('lKind').onchange=()=>{$('lBible').hidden=+$('lKind').value===1;$('lBook').hidden=!$('lBible').hidden}
+ const text=id=>$(id).selectedOptions[0].textContent
+ let active,fix
+ const msg=t=>$('lMsg').textContent=t
+ function save(){
+  if(read(key,{}).rev!==rev){msg('다른 창에서 변경됨 · 다시 열어 주세요.');return}
+  db.rev=uid()
+  if(!write(key,db)){msg('저장 실패 · 공간을 확인하세요.');return}
+  rev=db.rev;msg('저장됨');render()
+ }
+ function anchor(){
+  const f=$('lField').value,el=$('rf'+f),s=el.value,a=el.selectionStart===el.selectionEnd?0:el.selectionStart,b=el.selectionStart===el.selectionEnd?s.length:el.selectionEnd
+  if(!s.slice(a,b).trim()||romSaved(i).values?.[+f]!==s)return
+  return {f,a,q:s.slice(a,b),before:s.slice(Math.max(0,a-22),a),after:s.slice(b,b+22),snapshot:s.indexOf(s.slice(a,b))===s.lastIndexOf(s.slice(a,b))?null:s,unique:s.indexOf(s.slice(a,b))===s.lastIndexOf(s.slice(a,b)),version:1}
+ }
+ function button(node,label,fn){const b=document.createElement('button');b.textContent=label;b.onclick=fn;node.append(b)}
+ function render(){
+  const list=$('lClaims'),back=$('lReverse');list.replaceChildren();back.replaceChildren()
+  for(const x of db.claims.filter(x=>x.doc===doc)){
+   active??=x.id
+   const {q,a,f,before,after,unique} = x.anchor,s=$('rf'+f).value,p=s.indexOf(q)
+   const good=(!unique&&x.anchor.snapshot===s)||unique&&p>=0&&p===s.lastIndexOf(q)&&s.slice(0,p).endsWith(before)&&s.slice(p+q.length).startsWith(after)
+   const row=document.createElement('p');list.append(row)
+   button(row,(active===x.id?'✓ ':'')+x.kind+' · '+x.owner+' · '+x.review+' · '+q,()=>{active=x.id;render()})
+   row.append(good?' 위치 '+((unique?p:a)+1):' 연결 확인 필요')
+   button(row,fix===x.id?'선택 적용':'재지정',()=>{
+    if(fix!==x.id){fix=x.id;msg('위 노트에서 새 위치를 선택한 뒤 선택 적용을 누르세요.');render();return}
+    const r=anchor();if(!r)return msg('저장된 문장을 선택하세요.')
+    x.anchor={...r,version:x.anchor.version+1};fix=null;save()
+   })
+   if(fix===x.id)button(row,'취소',()=>{fix=null;msg('');render()})
+   button(row,'검토 상태 변경',()=>{x.review=text('lReview');save()})
+   for(const e of db.edges.filter(e=>e.claim===x.id&&!e.removed)){
+    const src=db.sources.find(z=>z.id===e.source)
+    row.append(document.createElement('br'),e.rel+' · '+e.form+' · '+(src?.label||'자료 없음')+' '+e.alias+' · '+(!src||src.pack&&labParse(src.addr)?.pack!==src.pack?'연결 확인 필요':e.checked?'위치 확인':'위치 미확인'))
+    button(row,'해제',()=>{e.removed=Date.now();save()})
+   }
+  }
+  for(const src of db.sources){
+   const links=db.edges.filter(e=>e.source===src.id&&!e.removed)
+   const d=document.createElement('details'),h=document.createElement('summary');h.textContent=src.label+' · 연결 '+links.length;d.append(h);back.append(d)
+   for(const e of links){const x=db.claims.find(t=>t.id===e.claim);if(x)button(d,'롬 '+(x.i+1)+' · '+x.anchor.q,()=>{romStudy(x.i);$('romWork').open=$('lEvidence').open=true;$('lClaims').scrollIntoView()})}
+  }
+ }
+ for(let n=0;n<4;n++){
+  const field=$('rf'+n);field.onfocus=()=>$('lField').value=n;field.addEventListener('input',render)
+ }
+ $('lNew').onclick=()=>{
+  const r=anchor();if(!r)return msg('노트를 입력하고 문장을 선택하세요.')
+  active=uid();db.claims.push({id:active,block:uid(),doc,i,anchor:r,kind:text('lClass'),owner:text('lOwner'),review:text('lReview')});save()
+ }
+ $('lAddr').oninput=()=>{$('lAlias').value='';$('lChecked').checked=false;const r=labParse($('lAddr').value);msg(r?'후보 '+ref(r.id)+' ~ '+r.end+'절 · 판본을 확인한 뒤 근거 추가를 누르세요.':'책과 범위를 확인하세요.')}
+ $('lAdd').onclick=()=>{
+  if(!active)return msg('먼저 주장을 등록하세요.')
+  let data,alias='',located=true
+  if(+$('lKind').value){
+   const fields=Array.from({length:6},(_,n)=>$('lb'+n).value.trim())
+   if(!fields[1])return msg('서명을 입력하세요.')
+   located=!!fields[4];data={fields,label:fields.filter(Boolean).join(' · ')}
+  }else{
+   const input=$('lAddr').value.trim(),r=labParse(input)
+   if(!r)return msg('책과 범위를 확인하세요. 예시 John.3.16-18')
+   const edition=+$('lEdition').value
+   const addr=labAddress(r.id)+(r.end===r.id.split('.')[2]?'':'-'+r.end);alias=$('lAlias').value.trim()||input
+   data={...r,addr,edition,scheme:'TBIL-1',label:(edition===4?(+r.id.split('.')[0]<27?'SBLGNT':'TAHOT'):text('lEdition'))+' '+addr}
+  }
+  const code=JSON.stringify(data)
+  let src=db.sources.find(z=>z.code===code)
+  if(!src){src={...data,id:uid(),code,rights:'위치만 저장'};db.sources.push(src)}
+  db.edges.push({id:uid(),claim:active,source:src.id,rel:text('lRel'),form:text('lForm'),alias,checked:located&&$('lChecked').checked,created:Date.now()})
+  $('lChecked').checked=false;save()
+ }
+ render()
+}
+
+function labHits(id){
+ const db=read('tbil.evidence.v1',{claims:[],edges:[],sources:[]}),[b,c,v]=id.split('.')
+ const refs=new Set(db.sources.filter(s=>s.addr&&s.addr.split('.')[0]===labAddress(id).split('.')[0]&&s.addr.split('.')[1]===c&&parseInt(s.addr.split('.')[2])<=+v&&+s.end>=+v).map(s=>s.id))
+ const claims=new Set(db.edges.filter(e=>!e.removed&&refs.has(e.source)).map(e=>e.claim))
+ return db.claims.filter(x=>claims.has(x.id))
+}
+function labOpenClaim(x){
+ romStudy(x.i);$('romWork').open=$('lEvidence').open=true;$('lClaims').scrollIntoView()
+}
+
+const labCodes=["Gen", "Exod", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Isa", "Jer", "Lam", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas", "1Pet", "2Pet", "1John", "2John", "3John", "Jude", "Rev"];const labCatalog={"areas": [{"id": "A", "title": "성경연구", "topics": ["성경 66권 각권 연구", "성경 개론", "성경의 구조와 문학", "성경 역사", "성경 지리", "성경 고고학", "성경 인물 연구", "성경 주제 연구"]}, {"id": "B", "title": "원어연구", "topics": ["성서 히브리어", "성서 아람어", "신약 헬라어", "형태론", "통사론", "의미론", "원어 용례 비교", "번역 연구"]}, {"id": "C", "title": "본문연구", "topics": ["본문비평", "사본 연구", "칠십인역", "사해문서", "역본 비교", "번역의 역사"]}, {"id": "D", "title": "신학연구", "topics": ["성경신학", "조직신학", "역사신학", "교의학", "철학적 신학", "기독교 윤리", "비교신학"]}], "modules": [{"id": "A-1.Rom", "title": "로마서 연구", "topic": "A-1", "related": ["B-3", "B-4", "B-5", "B-7", "C-1", "D-1", "D-2", "D-3"]}]}
+function labWindows(openAt){
+ frame(6)
+ document.body.classList.add('labDesktop')
+ scrollTo(0,0)
+ const key='tbil.windows.v1',root=$('m'),modes=['1단','2단','4단','계단식'],kinds=['성경 본문','원어','로마서 연구','메모']
+ const fresh=(id,loc,type)=>({id,loc,type,version:0,top:null,back:[],next:[],note:'',x:null,y:null})
+ const state=read(key,null)||{mode:2,serial:4,panes:[fresh(1,'5.1.17',0),fresh(2,'61.2.4',0),fresh(3,'5.1.17',1),fresh(4,'5.1.17',2)],closed:[],stack:[4,3,2,1]}
+ const narrow=matchMedia('(max-width:699px)'),cache=new Map()
+ root.innerHTML='<div id=wd><div class=wBar><button id=wExit>← 연구실</button><strong>윈도우</strong><div id=wModes></div><button id=wNew>＋ 새 창</button><select id=wRecent aria-label="최근 닫은 연구 창"></select><button id=wUndo>닫은 창 복구</button><small id=wStatus role=status></small></div><div id=wTabs></div><div id=wGrid></div></div>'
+ const desk=$('wd'),grid=$('wGrid'),active=()=>state.stack.at(-1),find=id=>state.panes.find(p=>p.id===id)
+ function save(){
+  if(desk.isConnected)$('wStatus').textContent=write(key,state)?(narrow.matches&&state.mode?'좁은 화면 · 한 창씩 보기':'창 '+state.panes.length+'개'):'저장 실패 · 메모를 복사하세요'
+ }
+ function button(label,title,fn){
+  const el=document.createElement('button');el.textContent=label;el.title=title;el.setAttribute('aria-label',title);el.onclick=fn;return el
+ }
+ function label(p){return (p.type===2?'로마서 '+p.loc.split('.')[1]+'장':ref(p.loc))+' · '+kinds[p.type]}
+ function tabs(){
+  $('wTabs').replaceChildren(...state.panes.map(p=>{
+   const el=button(p.id+'　'+label(p),label(p),()=>{focusPane(p);draw()})
+   el.setAttribute('aria-pressed',String(active()===p.id));return el
+  }))
+  $('wRecent').replaceChildren(new Option('최근 닫은 연구 창',''),...state.closed.slice().reverse().map(p=>new Option(p.id+' · '+label(p),p.id)))
+  $('wRecent').hidden=!state.closed.length
+  $('wUndo').disabled=!state.closed.length
+ }
+ function focusPane(p){
+  state.stack=state.stack.filter(x=>x!==p.id).concat(p.id)
+  for(const el of grid.children){el.classList.toggle('current',+el.dataset.id===p.id);el.style.zIndex=state.stack.indexOf(+el.dataset.id)+1}
+  tabs();save()
+ }
+ function add(loc,type=0,version=0){
+  const p=fresh(++state.serial,loc,type);p.version=version
+  state.panes.push(p);state.stack.push(p.id);draw()
+ }
+ function close(p){
+  p.slot=state.panes.indexOf(p);state.closed.push(p);state.panes=state.panes.filter(x=>x!==p);state.stack=state.stack.filter(x=>x!==p.id);draw()
+ }
+ const snapshot=({loc,top,type,version})=>({loc,top,type,version})
+ function move(p,loc,type,version=p.version){
+  if(!valid.has(loc))return
+  p.back.push(snapshot(p));p.next=[];Object.assign(p,{loc,type,version,top:null});draw()
+ }
+ function select(labels,value,aria,fn){
+  const el=document.createElement('select');el.setAttribute('aria-label',aria)
+  labels.forEach((x,i)=>el.add(new Option(x,i,false,i===value)))
+  el.onchange=()=>fn(+el.value);return el
+ }
+ function cascade(el,p,n){
+  const x=Math.min(Math.max(0,p.x??(n%8)*34),Math.max(0,grid.clientWidth-el.offsetWidth))
+  const y=Math.min(Math.max(0,p.y??(n%8)*32),Math.max(0,grid.clientHeight-el.offsetHeight))
+  el.style.left=x+'px';el.style.top=y+'px'
+ }
+ async function fill(p,body){
+  const [b,c,v]=p.loc.split('.').map(Number)
+  if(p.type===3){
+   const pad=document.createElement('textarea');pad.value=p.note;pad.placeholder='이 창의 연구 메모 · 이 브라우저에만 저장됩니다.'
+   pad.oninput=()=>{p.note=pad.value;save()};body.append(pad);pad.scrollTop=p.top||0;pad.onscroll=()=>{if(pad.isConnected){p.top=pad.scrollTop;save()}};return
+  }
+  if(p.type===2){
+   const d=romDepth[c-1],pair=romEvidence[c-1]
+   body.innerHTML='<small>ROMANS　 /　 '+c+'</small><h2>'+esc(d.title)+'</h2>'
+   d.sections.forEach((s,i)=>{
+    const block=document.createElement('div')
+    block.innerHTML='<h3>'+researchAreas[i]+' · '+esc(s.title)+'</h3><p>'+esc(s.body)+'</p>'
+    if(i===2)block.innerHTML+='<p>NIV 적용주석 '+pair[2]+'쪽 · '+esc(pair[4])+'</p><p>Constable '+pair[3]+'쪽 · '+esc(pair[5])+'</p>'
+    for(const addr of s.keys)block.append(button(ref(addr)+' ↗',ref(addr)+' 새 창',()=>add(addr)))
+    body.append(block)
+   })
+  }else{
+   if(!cache.has(b))cache.set(b,loadBook(b))
+   let rows
+   try{rows=await cache.get(b)}catch{cache.delete(b);body.textContent='본문을 불러오지 못했습니다.';return}
+   if(!body.isConnected)return
+   const j=p.type===1?4:p.version
+   const info=document.createElement('small');info.textContent=j===4?(b>=27?'TAHOT':'SBLGNT'):versions[j];body.append(info)
+   for(let i=1;i<=sizes[b][c-1];i++){
+    const addr=[b,c,i].join('.'),line=document.createElement('div')
+    line.className='wVerse'+(i===v?' chosen':'')
+    const t=document.createElement('bdi');t.textContent=contextual(rows,addr,j)
+    line.append(button(i+'',ref(addr)+' 새 창',()=>add(addr,p.type,p.version)),t)
+    body.append(line)
+   }
+  }
+  body.scrollTop=p.top??Math.max(0,(body.querySelector('.chosen')?.offsetTop||0)-60)
+  body.onscroll=()=>{if(body.isConnected){p.top=body.scrollTop;save()}}
+ }
+ function draw(){
+  if(!desk.isConnected)return
+  const m=narrow.matches?0:state.mode,limit=[1,2,4,Infinity][m]
+  grid.className='mode'+m
+  grid.replaceChildren();tabs()
+  Array.from($('wModes').children).forEach((el,n)=>el.setAttribute('aria-pressed',String(n===state.mode)))
+  const open=state.stack.slice(-limit)
+  if(!open.length)grid.textContent='열린 창이 없습니다. 새 창을 열거나 닫은 창을 복구하세요.'
+  state.panes.filter(p=>open.includes(p.id)).forEach((p,n)=>{
+   const el=document.createElement('div');el.dataset.id=p.id;el.className='wPane'+(active()===p.id?' current':'')
+   el.style.zIndex=state.stack.indexOf(p.id)+1
+   el.addEventListener('pointerdown',()=>{if(active()!==p.id)focusPane(p)})
+   const head=document.createElement('div'),tools=document.createElement('div'),body=document.createElement('div')
+   head.className='wHead';tools.className='wTools';body.className='wBody'
+   const title=document.createElement('strong');title.textContent=p.id+'　'+label(p)
+   for(const [arrow,a,z] of [['‹','back','next'],['›','next','back']]){
+    const t=button(arrow,a==='back'?'이전 위치':'다음 위치',()=>{p[z].push(snapshot(p));Object.assign(p,p[a].pop());draw()})
+    t.disabled=!p[a].length;head.append(t)
+   }
+   head.append(title,button('＋','같은 자료 새 창',()=>add(p.loc,p.type===3?0:p.type,p.version)),button('×','창 닫기',()=>close(p)))
+   const [b,c,v]=p.loc.split('.').map(Number)
+   tools.append(select(kinds,p.type,'자료 종류',t=>move(p,t===2&&b!==5?'5.1.1':p.loc,t)))
+   if(p.type!==2)tools.append(select(labCodes.map((_,i)=>books[(i+27)%66]),(b+39)%66,'성경',i=>move(p,(i+27)%66+'.1.1',p.type)))
+   tools.append(select(sizes[b].map((_,i)=>i+1+'장'),c-1,'장',i=>move(p,b+'.'+(i+1)+'.1',p.type)))
+   if(p.type!==2)tools.append(select(Array.from({length:sizes[b][c-1]},(_,i)=>i+1+'절'),v-1,'절',i=>move(p,b+'.'+c+'.'+(i+1),p.type)))
+   if(!p.type)tools.append(select(['한글','EN','中文','ES'],p.version,'역본',i=>move(p,p.loc,0,i)))
+   if(p.type<2)tools.append(button("근거","근거로 연결",()=>labCite(b===5?c-1:0,p.loc,p.type===1?4:p.version)))
+   if(p.type<2){
+    const hits=labHits(p.loc)
+    if(hits.length)tools.append(button('연결 '+hits.length,'연결된 주장',()=>{
+     const links=document.createElement('div')
+     for(const x of hits)links.append(button(x.anchor.q,'노트 열기',()=>labOpenClaim(x)))
+     body.prepend(links);body.scrollTop=0
+    }))
+   }
+   el.append(head,tools,body);grid.append(el)
+   if(m===3){
+    cascade(el,p,n)
+    title.onpointerdown=e=>{
+     title.setPointerCapture(e.pointerId)
+     const x=e.clientX-el.offsetLeft,y=e.clientY-el.offsetTop
+     title.onpointermove=t=>{p.x=t.clientX-x;p.y=t.clientY-y;cascade(el,p,n)}
+     title.onlostpointercapture=()=>{title.onpointermove=null;save()}
+    }
+   }
+   fill(p,body)
+  })
+  save()
+ }
+ modes.forEach((x,i)=>$('wModes').append(button(x,x,()=>{state.mode=i;draw()})))
+ $('wNew').onclick=()=>add(find(active())?.loc||'5.1.17')
+ function reopen(id){
+  const p=state.closed.find(x=>x.id===id);if(!p)return
+  state.closed=state.closed.filter(x=>x!==p);state.panes.splice(p.slot??state.panes.length,0,p);state.stack.push(id);draw()
+ }
+ $('wRecent').onchange=e=>reopen(+e.target.value)
+ $('wUndo').onclick=()=>reopen(state.closed.at(-1)?.id)
+ $('wExit').onclick=labHome
+ if(Array.isArray(openAt)){
+  const [,c,v]=openAt[0].split('.')
+  $('wExit').textContent='← 로마서 '+c+'장'
+  $('wExit').onclick=()=>{romStudy(+c-1);$('lv').value=v;$('lv').onchange();$('route').scrollIntoView()}
+ }
+ const observer=new ResizeObserver(()=>{if(!desk.isConnected){observer.disconnect();return}if(grid.className==='mode3')for(const [n,el] of Array.from(grid.children).entries())cascade(el,find(+el.dataset.id),n)})
+ observer.observe(grid)
+ narrow.onchange=draw
+ if(Array.isArray(openAt)){for(const id of openAt)add(id);return}
+ if(typeof openAt==='string'&&valid.has(openAt))add(openAt);else draw()
+}
+let labArea='A',labTopic='A-1',labBook='Rom'
+function labHome(){
+ if($('pop').open)$('pop').close()
+ frame(6)
+ const root=$('m')
+ root.innerHTML='<div class="lab" lang="ko"><small>THE BOOK I LOVE　 /　 BIBLE LAB</small><h1>성경연구실 <em>Bible Lab</em></h1><p>연구할 분야를 선택하세요. 로마서 연구는 16장 전체를 열어 볼 수 있습니다.</p><button data-act="windows">연구 윈도우 열기　↗</button><div id="labAreas"></div><div class="labSplit"><div id="labTopics"></div><section id="labContent"></section></div><footer>기존 자료　'+btn('study','신학 강의 모음')+'　'+cxButton('course','43개 강의계획')+'　'+cxButton('open','성구사전')+'</footer></div>'
+ const make=(parent,label,selected,action)=>{
+  const el=document.createElement('button')
+  el.textContent=label;el.setAttribute('aria-pressed',String(selected))
+  el.onclick=action;parent.append(el);return el
+ }
+ function update(){
+  const area=labCatalog.areas.find(a=>a.id===labArea)
+  $('labAreas').replaceChildren();$('labTopics').replaceChildren()
+  for(const a of labCatalog.areas){
+   make($('labAreas'),a.id+'　'+a.title+'　'+a.topics.length,a===area,()=>{
+    labArea=a.id;labTopic=a.id+'-1';update();$('labAreas').querySelector('[aria-pressed=true]').focus({preventScroll:true})
+   })
+  }
+  area.topics.forEach((t,i)=>{
+   const id=area.id+'-'+(i+1)
+   make($('labTopics'),id+'　'+t,id===labTopic,()=>{
+    labTopic=id;update();$('labTopics').querySelector('[aria-pressed=true]').focus({preventScroll:true})
+    if(innerWidth<680)$('labContent').scrollIntoView({block:'nearest'})
+   })
+  })
+  const panel=$('labContent')
+  const modules=labCatalog.modules.filter(m=>m.topic===labTopic||m.related.includes(labTopic))
+  panel.innerHTML='<small>'+labTopic+'　 /　'+area.title+'</small><h2>'+area.topics[Number(labTopic.split('-')[1])-1]+'</h2>'
+  if(labTopic==='A-1'){
+   panel.innerHTML+='<div class="labFeature" id="labFeature"></div><p>정경 순서 · 시범 연구 1권 / 전체 66권</p><div id="labBooks"></div>'
+   function select(){
+    const box=$('labBooks');box.replaceChildren()
+    const label=books[(labCodes.indexOf(labBook)+27)%66]
+    const found=modules.find(m=>m.id===labTopic+'.'+labBook)
+    $('labFeature').innerHTML=found?'<small>시범 모듈　 /　 16장 · 6개 연구 영역</small><h3>로마서 연구</h3>'+btn('rom:0','로마서 연구 열기 →'):'<small>연구 모듈 준비 중</small><h3>'+esc(label)+'</h3>'+btn('go:'+((labCodes.indexOf(labBook)+27)%66)+'.1.1','성경 본문 읽기 →')
+    labCodes.forEach((code,i)=>{
+     if(i===0||i===39){const h=document.createElement('strong');h.textContent=i===0?'구약 39권':'신약 27권';box.append(h)}
+     const el=make(box,books[(i+27)%66],labBook===code,()=>{labBook=code;select();box.querySelector('[aria-pressed=true]').focus({preventScroll:true});$('labFeature').scrollIntoView({block:'nearest'})})
+     if(code==='Rom')el.className='labPublished'
+    })
+   }
+   select()
+  }else{
+   panel.innerHTML+='<p>독립 연구 모듈 준비 중</p>'
+   if(modules.length){
+    const idx=labTopic.startsWith('B')?1:labTopic==='C-1'?0:{'D-1':3,'D-2':4,'D-3':5}[labTopic]
+    panel.innerHTML+='<div class="labFeature"><small>관련 연구 · 로마서</small><h3>'+researchAreas[idx]+'</h3><div id="labRelated"></div></div>'
+    romDepth.forEach((d,i)=>make($('labRelated'),(i+1)+'장　'+d.sections[idx].title,false,()=>{
+     romStudy(i);const item=document.querySelectorAll('#depth .rdItem')[idx];item.open=true;item.scrollIntoView({block:'center'})
+    }))
+   }
+   if(['D-1','D-3'].includes(labTopic))panel.insertAdjacentHTML('beforeend','<p>'+btn('study','기존 강의 모음 보기 →')+'</p>')
+  }
+ }
+ update();window.scrollTo(0,0)
+}
+
+if(location.hash==='#concordance')cxOpen();else if(location.hash==='#windows')labWindows();else if(location.hash==='#lab')labHome();else if(location.hash)labJump();else void 0
 if(location.protocol.startsWith('http')&&'serviceWorker' in navigator){
  showStatus(T(104))
  navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>showStatus('✓ '+T(106))).catch(()=>showStatus(T(105)))
